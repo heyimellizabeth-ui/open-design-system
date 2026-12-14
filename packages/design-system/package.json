@@ -1,0 +1,9 @@
+{
+  "name": "@heyimellizabeth-ui/design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Project-owned semantic CSS tokens for Open Design System",
+  "exports": {
+    "./tokens.css": "./src/tokens.css"
+  }
+}

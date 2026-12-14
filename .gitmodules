@@ -1,0 +1,24 @@
+[submodule "sources/astryx"]
+	path = sources/astryx
+	url = https://github.com/heyimellizabeth-ui/astryx.git
+	branch = main
+[submodule "sources/bootstrap"]
+	path = sources/bootstrap
+	url = https://github.com/heyimellizabeth-ui/bootstrap.git
+	branch = main
+[submodule "sources/everything-claude-code"]
+	path = sources/everything-claude-code
+	url = https://github.com/heyimellizabeth-ui/everything-claude-code.git
+	branch = main
+[submodule "sources/andrej-karpathy-skills"]
+	path = sources/andrej-karpathy-skills
+	url = https://github.com/heyimellizabeth-ui/andrej-karpathy-skills.git
+	branch = main
+[submodule "sources/ui-ux-pro-max-skill"]
+	path = sources/ui-ux-pro-max-skill
+	url = https://github.com/heyimellizabeth-ui/ui-ux-pro-max-skill.git
+	branch = main
+[submodule "sources/taste-skill"]
+	path = sources/taste-skill
+	url = https://github.com/heyimellizabeth-ui/taste-skill.git
+	branch = main
